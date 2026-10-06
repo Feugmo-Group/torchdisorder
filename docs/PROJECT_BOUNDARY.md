@@ -139,10 +139,7 @@ atoms.
   "Unspecified error".
 - Rorqual has far more H100s available than Nibi and is the better default for
   GPU work.
-- **Nibi VASP is currently broken** at MPI init (see
-  `torchdisorder/docs/nibi_vasp_mpi_ticket.md`); a job that ran on 21 September
-  fails identically on 23 September. Do not spend time re-diagnosing it
-  independently.
+- **Nibi VASP works when launched with `mpirun vasp_std`**; `srun` dies at MPI_Init ("Missing hostname ... business card"). Jobs 23337183 (6.6.0) and 23337208 (6.6.1) ran clean; module chains in `torchdisorder/calculations/Li2HfCl6/README.md`.
 
 ## Keeping this file honest
 
