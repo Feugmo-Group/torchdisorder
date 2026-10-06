@@ -87,6 +87,7 @@ our MD frames only; TorchDisorder structures are not used without asking.
 | MD trajectories | Nibi, not in git | ~1.3 GB per run; only reduced MSD tiers are tracked |
 | fracMD glasses, x = 67, 70, 75 | `Fractional_Calculus-lips-diffusion/gfckit/data/fracmd/structures/` | ~8070 atoms, class2 (Ariga) melt-quench; **not validated against scattering**, including x = 70, which is not the validated lips70. See the caveat below. |
 | beta-Li3PS4 crystal (announced 1 Oct 2026) | published structure, COD 1570310 (Homma et al., Solid State Ionics 182, 53 (2011), 637 K) | used by the fractional side only as an MD starting configuration (LiPS-25 MACE) for transport and anion-rotation interventions; no structure refinement, no claims about the structure |
+| x = 75 MACE glass (announced 6 Oct 2026) | Rorqual `$SCRATCH/glass_mace/` while running; archived in `~/projects/def-ctetsass/ctetsass/lips_diffusion_calculations/glass_mace/` | 2304 atoms (Li3PS4, exactly x = 75), melt-quenched under LiPS-25 MACE from the beta-Li3PS4 cell at its crystal density (NVT, 1000 K melt, quench to 300 K), 3 independent seeds; used only as MD starting configurations for the MACE anion-rotation interventions; **not validated against scattering**, no structural claims; TorchDisorder may take it for validation if useful |
 | MLIP environments | `~/mlipenv` on Nibi and Rorqual | pin **e3nn 0.4.4**, or the MACE checkpoint will not unpickle |
 
 ### What the fracMD structures can and cannot support
